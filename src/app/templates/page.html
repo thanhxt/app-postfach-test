@@ -1,0 +1,24 @@
+<h1>{{ tx.title }}</h1>
+
+<p class="lead">{{ tx.lead }}</p>
+
+{% include "_links.html" %}
+{% include "_problem.html" %}
+
+{% if mails is defined %}
+{% if mails %}
+<div class="table-wrap" role="region" aria-labelledby="inbox-caption" tabindex="0">
+  <table class="table">
+    <caption id="inbox-caption">{{ tx.inbox }}</caption>
+    <thead><tr><th scope="col">{{ tx.col_subject }}</th><th scope="col">{{ tx.col_from }}</th><th scope="col">{{ tx.col_received }}</th></tr></thead>
+    <tbody>
+      {% for m in mails %}
+      <tr><th scope="row">{{ m.subject }}</th><td>{{ m.sender }}</td><td>{{ m.received }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<p>{{ tx.inbox_empty }}</p>
+{% endif %}
+{% endif %}

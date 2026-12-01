@@ -1,0 +1,23 @@
+{
+  "ohne_postfach": ["dev:gast", "student-empty"],
+  "gesperrt": ["dev:admin"],
+  "posteingang": [
+    {"vor_minuten": 45, "von": "it-service@hka.example", "betreff": "Geplante Wartung des WLANs am Samstag"},
+    {"vor_minuten": 180, "von": "pruefungsamt@hka.example", "betreff": "Prüfungsanmeldung für das Wintersemester ist geöffnet"},
+    {"vor_minuten": 1560, "von": "bibliothek@hka.example", "betreff": "Erinnerung: Leihfrist endet in drei Tagen"},
+    {"vor_minuten": 2880, "von": "studierendensekretariat@hka.example", "betreff": "Rückmeldung zum Sommersemester"},
+    {"vor_minuten": 4620, "von": "veranstaltungen@hka.example", "betreff": "Veranstaltungen dieser Woche an der Hochschule"},
+    {"vor_minuten": 7200, "von": "mensa@hka.example", "betreff": "Speiseplan der kommenden Woche"},
+    {"vor_minuten": 11520, "von": "lernplattform@hka.example", "betreff": "Neue Version der Lernplattform"},
+    {"vor_minuten": 17280, "von": "hochschulsport@hka.example", "betreff": "Kursanmeldung Hochschulsport"}
+  ],
+  "termine": [
+    {"wochentag": 0, "beginn": "09:45", "ende": "11:15", "titel": "Vorlesung Softwaretechnik"},
+    {"wochentag": 0, "beginn": "14:00", "ende": "15:00", "titel": "Teambesprechung"},
+    {"wochentag": 1, "beginn": "08:00", "ende": "09:30", "titel": "Übung Datenbanken"},
+    {"wochentag": 2, "beginn": "11:30", "ende": "13:00", "titel": "Vorlesung Verteilte Systeme"},
+    {"wochentag": 2, "beginn": "15:00", "ende": "16:00", "titel": "Sprechstunde"},
+    {"wochentag": 3, "beginn": "10:00", "ende": "12:00", "titel": "Labor Rechnernetze"},
+    {"wochentag": 4, "beginn": "09:00", "ende": "10:00", "titel": "Projektbesprechung"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "postfach-test",
+  "name": "Postfach",
+  "name_en": "Mailbox",
+  "category": "Kommunikation",
+  "menu": { "label": "Postfach", "label_en": "Mailbox", "icon": "mail" },
+  "roles": ["student", "employee", "professor"],
+  "adapters": ["exchange:mail-read", "exchange:mail-send", "exchange:calendar-read"],
+  "version": "0.1.0"
+}

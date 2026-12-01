@@ -1,0 +1,18 @@
+{
+  "seiten": [
+    { "pfad": "/", "personen": ["student-test", "student-empty"] },
+    { "pfad": "/gesendet", "personen": ["student-test", "student-empty"] },
+    {
+      "pfad": "/neu",
+      "personen": ["student-test"],
+      "zustaende": [
+        {
+          "name": "Fehler im Formular",
+          "schritte": [{ "klick": "[data-dialog-open]" }, { "klick": "#confirm-send button[value=confirm]" }, { "warte": ".error-summary" }]
+        }
+      ]
+    },
+    { "pfad": "/kalender?datum=2026-11-30", "personen": ["student-test", "student-empty"] }
+  ],
+  "keine_seiten": { "/status": "liefert JSON (Statusseite des SDK, HKA-71)" }
+}

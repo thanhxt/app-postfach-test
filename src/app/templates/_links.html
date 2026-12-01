@@ -1,0 +1,6 @@
+{# Bereiche des Postfachs als einfache Links (kein eigenes Menü: das Menü kommt vom Portal). #}
+<ul class="bereiche" aria-label="{{ tx.sections }}">
+  {% for key, path in [("inbox", "/"), ("sent", "/gesendet"), ("new", "/neu"), ("calendar", "/kalender")] %}
+  <li><a href="{{ url(path) }}"{% if key == current %} aria-current="page"{% endif %}>{{ tx[key] }}</a></li>
+  {% endfor %}
+</ul>

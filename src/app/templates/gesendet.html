@@ -1,0 +1,33 @@
+<h1>{{ tx.title }}</h1>
+
+{% include "_links.html" %}
+
+<h2>{{ tx.sent }}</h2>
+
+{% if sent_ok %}
+<div class="notice" role="status"><p>{{ tx.sent_ok }}</p></div>
+{% endif %}
+{% include "_problem.html" %}
+
+{% if mails is defined %}
+{% if mails %}
+<div class="table-wrap" role="region" aria-labelledby="sent-caption" tabindex="0">
+  <table class="table">
+    <caption id="sent-caption">{{ tx.sent }}</caption>
+    <thead><tr><th scope="col">{{ tx.col_subject }}</th><th scope="col">{{ tx.col_to }}</th><th scope="col">{{ tx.col_sent }}</th><th scope="col">{{ tx.col_text }}</th></tr></thead>
+    <tbody>
+      {% for m in mails %}
+      <tr>
+        <th scope="row">{{ m.subject }}</th>
+        <td>{{ m.to }}</td>
+        <td>{{ m.sent }}</td>
+        <td><details><summary>{{ tx.show_text }}</summary><p class="mailtext">{{ m.text }}</p></details></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<p>{{ tx.sent_empty }}</p>
+{% endif %}
+{% endif %}

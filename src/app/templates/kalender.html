@@ -1,0 +1,18 @@
+<h1>{{ tx.title }}</h1>
+
+{% include "_links.html" %}
+
+<h2>{{ tx.calendar }}</h2>
+
+{% include "_problem.html" %}
+
+<form method="get" action="{{ url('/kalender') }}" class="auswahl">
+  {% include "_datum.html" %}
+  <div class="actions" data-ohne-skript>
+    <button type="submit" class="btn btn--primary">{{ tx.show }}</button>
+  </div>
+</form>
+
+{% if week %}{% include "_woche.html" %}{% endif %}
+
+<script src="{{ url('/static/app.js') }}" defer></script>

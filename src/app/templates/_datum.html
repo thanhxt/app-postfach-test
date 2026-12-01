@@ -1,0 +1,13 @@
+{# Datumsleiste wie in der App „Stundenplan“: « ‹ ⌖ [Datum] › » – ein neues Datum lädt die Woche neu. #}
+<div class="field datum">
+  <label for="datum">{{ tx.date }}</label>
+  <div class="datum__leiste">
+    {% for key, href in (nav or [])[:3] %}
+    <a class="btn btn--secondary datum__knopf" href="{{ href }}" title="{{ tx[key] }}"><span aria-hidden="true">{{ tx.nav_symbols[key] }}</span><span class="visually-hidden">{{ tx[key] }}</span></a>
+    {% endfor %}
+    <input id="datum" name="datum" type="date" value="{{ datum }}" data-sofort>
+    {% for key, href in (nav or [])[3:] %}
+    <a class="btn btn--secondary datum__knopf" href="{{ href }}" title="{{ tx[key] }}"><span aria-hidden="true">{{ tx.nav_symbols[key] }}</span><span class="visually-hidden">{{ tx[key] }}</span></a>
+    {% endfor %}
+  </div>
+</div>
