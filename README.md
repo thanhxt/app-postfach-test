@@ -27,6 +27,10 @@ Entscheidungen:
 - Der Kalender nutzt das Raster der App „Stundenplan“, mit sieben statt fünf Tagen (Exchange liefert die ganze Woche).
 - Die Bereiche Posteingang, Gesendet, Neue Mail und Kalender sind einfache Links, kein eigenes Menü (Skill ui-regeln).
 - Die App speichert nichts (Regel R-SCHN-4).
+- Die Seitenprüfung im Browser (`make check-seiten`) lädt jede Seite nur mit Status 200 und meldet dafür die
+  Testperson an. Für `student-empty` (kein Postfach) antwortet die App absichtlich mit 404, deshalb prüft der Browser
+  nur `student-test`, dazu die Zustände „Fehler im Formular“ und „Mail gesendet“. Die Fehlerseiten (404, 403) prüfen
+  die Tests in `tests/test_postfach.py`: Status, Text und `role="alert"`.
 
 ## Testanleitung
 
